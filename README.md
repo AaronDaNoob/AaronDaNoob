@@ -13,13 +13,10 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [DrumVault](https://drumvault-aaron.vercel.app) | A focused marketplace for producer-made drumkits, samples, and sound design tools. | Audio · Supabase · Vanilla JS |
-| [QuizHub Beta](https://quizhubbeta.vercel.app) | A quiz platform for turning study sessions into something more engaging. | EdTech · JavaScript · Vercel |
 
 ## LeetCode
 
 <a href="https://leetcode.com/u/AaronLewis/"><img src="https://leetcard.jacoblin.cool/AaronLewis?theme=dark&font=Space%20Grotesk&ext=heatmap" alt="Aaron Lewis LeetCode statistics" /></a>
-
-Stats are served by the card endpoint and refresh automatically when GitHub renders the profile.
 
 ## Find me
 
