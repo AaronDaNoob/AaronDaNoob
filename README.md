@@ -13,6 +13,7 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [DrumVault](https://drumvault-aaron.vercel.app) | A focused marketplace for producer-made drumkits, samples, and sound design tools. | Audio · Supabase · Vanilla JS |
+| [Morph VST](https://github.com/AaronDaNoob/MorphVST-beta) | An audio plugin for creative sound shaping and morphing. Currently under active development. | C++ · JUCE · VST3 |
 
 ## LeetCode
 
