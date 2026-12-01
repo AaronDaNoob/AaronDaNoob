@@ -1,4 +1,4 @@
-# Aaron Lewis
+<img src="./profile-banner.svg" alt="Aaron Lewis — Producer and Artist" />
 
 ### Developer · Producer · Artist
 
@@ -10,6 +10,8 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 
 ## Selected work
 
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=C9F26D&height=2" alt="section divider" /></p>
+
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [DrumVault](https://drumvault-aaron.vercel.app) | A focused marketplace for producer-made drumkits, samples, and sound design tools. | Audio · Supabase · Vanilla JS |
@@ -19,6 +21,8 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 ## LeetCode
 
 <a href="https://leetcode.com/u/AaronLewis/"><img src="https://leetcard.jacoblin.cool/AaronLewis?theme=dark&font=Space%20Grotesk&ext=heatmap" alt="Aaron Lewis LeetCode statistics" /></a>
+
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=AaronDaNoob&bg_color=171714&color=C9F26D&line=EF613D&point=F3EFE7&area=true&hide_border=true" alt="GitHub activity graph" /></p>
 
 ## Find me
 
