@@ -22,7 +22,6 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 
 ## Find me
 
-- [GitHub](https://github.com/AaronDaNoob)
 - [LeetCode](https://leetcode.com/u/AaronLewis/)
 - [Instagram](https://www.instagram.com/prod_aaron/)
 - [DrumVault](https://drumvault-aaron.vercel.app/#/)
