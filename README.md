@@ -1,5 +1,3 @@
-<img src="./profile-banner.svg" alt="Aaron Lewis — Producer and Artist" />
-
 ### Developer · Producer · Artist
 
 I turn messy ideas into sharp, useful digital experiences — from producer tools to learning platforms.
@@ -10,7 +8,6 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 
 ## Selected work
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=C9F26D&height=2" alt="section divider" /></p>
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -22,7 +19,6 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 
 <a href="https://leetcode.com/u/AaronLewis/"><img src="https://leetcard.jacoblin.cool/AaronLewis?theme=dark&font=Space%20Grotesk&ext=heatmap" alt="Aaron Lewis LeetCode statistics" /></a>
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=AaronDaNoob&bg_color=171714&color=C9F26D&line=EF613D&point=F3EFE7&area=true&hide_border=true" alt="GitHub activity graph" /></p>
 
 ## Find me
 
