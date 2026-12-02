@@ -1,6 +1,5 @@
 <div align="center">
 
-# Aaron Lewis
 
 ### Developer · Producer · Artist
 
@@ -58,7 +57,7 @@ An AI workspace project under active development, being shaped in public around 
 <tr>
 <td width="50%">
 
-### [Morph VST ](https://github.com/AaronDaNoob/MorphVST-beta)
+### [MorphVST ](https://github.com/AaronDaNoob/MorphVST-beta)
 
 An audio plugin for creative sound shaping and morphing, currently under active development.
 
