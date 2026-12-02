@@ -49,7 +49,7 @@ A browser-based creative playground for experimenting with nostalgic visual effe
 
 ### [ClaudePool ↗](https://github.com/AaronDaNoob/ClaudePool-beta)
 
-An AI workspace project being shaped in public around focused creative and developer workflows.
+An AI workspace project under active development, being shaped in public around focused creative and developer workflows.
 
 `React` `TypeScript`
 
