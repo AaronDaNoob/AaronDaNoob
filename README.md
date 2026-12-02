@@ -13,6 +13,9 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 | --- | --- | --- |
 | [DrumVault](https://drumvault-aaron.vercel.app) | A focused marketplace for producer-made drumkits, samples, and sound design tools. | Audio · Supabase · Vanilla JS |
 | [QuizHub Beta](https://quizhubbeta.vercel.app) | A quiz platform for turning study sessions into something more engaging. | EdTech · JavaScript · Vercel |
+| [ClubLaptops](https://clublaptops.vercel.app) | E-commerce website for browsing and shopping laptops and PCs. | TypeScript · Vercel |
+| [RetroVFX](https://retrovfx.vercel.app) | A creative browser-based visual effects experiment. | TypeScript · Vercel |
+| [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta) | AI workspace project currently being shaped in public. | React · TypeScript |
 | [Morph VST](https://github.com/AaronDaNoob/MorphVST-beta) | An audio plugin for creative sound shaping and morphing. Currently under active development. | C++ · JUCE · VST3 |
 
 ## LeetCode
