@@ -1,6 +1,6 @@
 <div align="center">
 
-# AARON LEWIS
+# Aaron Lewis
 
 ### Developer · Producer · Artist
 
@@ -18,7 +18,7 @@ I build useful software, expressive interfaces, and tools for people who make th
 <tr>
 <td width="50%">
 
-### [DrumVault ↗](https://drumvault-aaron.vercel.app)
+### [DrumVault ](https://drumvault-aaron.vercel.app)
 
 A producer-first marketplace for discovering, previewing, and sharing drumkits, samples, and sound design tools.
 
@@ -27,7 +27,7 @@ A producer-first marketplace for discovering, previewing, and sharing drumkits, 
 </td>
 <td width="50%">
 
-### [QuizHub Beta ↗](https://quizhubbeta.vercel.app)
+### [QuizHub Beta ](https://quizhubbeta.vercel.app)
 
 A study-focused quiz platform designed to make revision more interactive, organized, and enjoyable.
 
@@ -38,7 +38,7 @@ A study-focused quiz platform designed to make revision more interactive, organi
 <tr>
 <td width="50%">
 
-### [RetroVFX ↗](https://retrovfx.vercel.app)
+### [RetroVFX ](https://retrovfx.vercel.app)
 
 A browser-based creative playground for experimenting with nostalgic visual effects and expressive motion.
 
@@ -47,7 +47,7 @@ A browser-based creative playground for experimenting with nostalgic visual effe
 </td>
 <td width="50%">
 
-### [ClaudePool ↗](https://github.com/AaronDaNoob/ClaudePool-beta)
+### [ClaudePool ](https://github.com/AaronDaNoob/ClaudePool-beta)
 
 An AI workspace project under active development, being shaped in public around focused creative and developer workflows.
 
@@ -58,7 +58,7 @@ An AI workspace project under active development, being shaped in public around 
 <tr>
 <td width="50%">
 
-### [Morph VST ↗](https://github.com/AaronDaNoob/MorphVST-beta)
+### [Morph VST ](https://github.com/AaronDaNoob/MorphVST-beta)
 
 An audio plugin for creative sound shaping and morphing, currently under active development.
 
@@ -67,7 +67,7 @@ An audio plugin for creative sound shaping and morphing, currently under active 
 </td>
 <td width="50%">
 
-### [ClubLaptops ↗](https://clublaptops.vercel.app)
+### [ClubLaptops ](https://clublaptops.vercel.app)
 
 A complete laptop and PC e-commerce experience built for browsing, comparing, and shopping tech with clarity.
 
