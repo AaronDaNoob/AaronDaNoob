@@ -24,5 +24,5 @@ Currently exploring the intersection of useful software, expressive interfaces, 
 
 - [LeetCode](https://leetcode.com/u/AaronLewis/)
 - [Instagram](https://www.instagram.com/prod_aaron/)
-- [DrumVault]((https://drumvault-aaron.vercel.app/#/producer/prod_aaron))
+- [DrumVault profile](https://drumvault-aaron.vercel.app/#/producer/prod_aaron)
 - [Elsewhere](https://guns.lol/prod_aaron)
