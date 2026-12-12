@@ -2,7 +2,7 @@
 
 ### Audio Engineer · Producer · Software Developer
 
-I build robust web applications, creative developer tools, and high-performance audio software. Focused on clean architecture, responsive interfaces, and practical problem solving.
+Building high-performance audio tools, plugins, and web applications. Focused on sound design, clean software architecture, and immersive digital experiences.
 
 ---
 
