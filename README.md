@@ -52,7 +52,7 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 ### [DrumVault](https://drumvault-aaron.vercel.app)
 <img src="https://img.shields.io/badge/status-active_development-0284c7?style=flat" />
 
-A high-performance marketplace for producer-made sound design tools, samples, and drumkits.
+A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
 `Audio` `Supabase` `Vanilla JS`
 
@@ -62,7 +62,7 @@ A high-performance marketplace for producer-made sound design tools, samples, an
 ### [QuizHub Beta](https://quizhubbeta.vercel.app)
 <img src="https://img.shields.io/badge/status-stable-059669?style=flat" />
 
-An interactive quiz management and learning platform with structured question banks, review rendering, and scoring analytics.
+A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
 `EdTech` `JavaScript` `Vercel`
 
@@ -74,7 +74,7 @@ An interactive quiz management and learning platform with structured question ba
 ### [RetroVFX](https://retrovfx.vercel.app)
 <img src="https://img.shields.io/badge/status-active-4f46e5?style=flat" />
 
-A browser-based visual effects playground exploring retro graphics, shader effects, and expressive DOM manipulation.
+An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
 `TypeScript` `Vercel`
 
@@ -84,7 +84,7 @@ A browser-based visual effects playground exploring retro graphics, shader effec
 ### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
 <img src="https://img.shields.io/badge/status-active_development-0284c7?style=flat" />
 
-An experimental AI workspace application designed for collaborative developer workflows and context management.
+An experimental AI-powered workspace application built to streamline collaborative coding, context organization, and developer workflows.
 
 `React` `TypeScript`
 
@@ -96,7 +96,7 @@ An experimental AI workspace application designed for collaborative developer wo
 ### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
 <img src="https://img.shields.io/badge/status-active_development-0284c7?style=flat" />
 
-A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing.
+A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-time spectral morphing and advanced sound shaping.
 
 `C++` `JUCE` `VST3`
 
@@ -106,7 +106,7 @@ A cross-platform audio plugin engineered in C++ using the JUCE framework for rea
 ### [ClubLaptops](https://clublaptops.vercel.app)
 <img src="https://img.shields.io/badge/status-archived-475569?style=flat" />
 
-A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware.
+A fully responsive e-commerce web application designed for browsing, filtering, and comparing personal computing hardware.
 
 `TypeScript` `Vercel`
 
