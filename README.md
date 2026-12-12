@@ -8,10 +8,10 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
 
 ## Technical Stack
 
-- **Languages & Core**: TypeScript, JavaScript, C++, HTML5, CSS3 / Modern CSS
+- **Languages & Core**: C, C++, Python, TypeScript, JavaScript, HTML5, CSS3
 - **Frameworks & Libraries**: React, Next.js, JUCE, Node.js, Express
-- **Databases & Cloud**: Supabase, PostgreSQL, REST APIs, Vercel Edge Hosting
-- **Tools & Workflow**: Git, GitHub Actions, Web Audio API, Vite, Webpack
+- **Databases & Storage**: MySQL, PostgreSQL, Supabase
+- **Tools & 3D**: Blender, Git, GitHub Actions, Web Audio API, Vercel
 
 ---
 
