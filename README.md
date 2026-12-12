@@ -11,11 +11,9 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/JUCE-1B1B1B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/MicroPython-2B303B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Verilog-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AMD_Vivado-0071C5?style=for-the-badge" />
   <img src="https://img.shields.io/badge/KiCad-31648C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LTspice-B91C1C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cedar_Logic-4F46E5?style=for-the-badge" />
@@ -48,18 +46,20 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [DrumVault](https://drumvault-aaron.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/ACTIVE_DEV-0EA5E9?style=flat)]()
+### [DrumVault](https://drumvault-aaron.vercel.app)
+<img src="https://img.shields.io/badge/Status-Active_Development-0EA5E9?style=flat-square" />
 
 A high-performance marketplace for producer-made sound design tools, samples, and drumkits.
 
 `Audio` `Supabase` `Vanilla JS`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [QuizHub Beta](https://quizhubbeta.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/STABLE-10B981?style=flat)]()
+### [QuizHub Beta](https://quizhubbeta.vercel.app)
+<img src="https://img.shields.io/badge/Status-Stable-10B981?style=flat-square" />
 
 An interactive quiz management and learning platform with structured question banks, review rendering, and scoring analytics.
 
@@ -68,18 +68,20 @@ An interactive quiz management and learning platform with structured question ba
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [RetroVFX](https://retrovfx.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/ACTIVE-6366F1?style=flat)]()
+### [RetroVFX](https://retrovfx.vercel.app)
+<img src="https://img.shields.io/badge/Status-Active-6366F1?style=flat-square" />
 
 A browser-based visual effects playground exploring retro graphics, shader effects, and expressive DOM manipulation.
 
 `TypeScript` `Vercel`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta) &nbsp;[![Status](https://img.shields.io/badge/ACTIVE_DEV-0EA5E9?style=flat)]()
+### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
+<img src="https://img.shields.io/badge/Status-Active_Development-0EA5E9?style=flat-square" />
 
 An experimental AI workspace application designed for collaborative developer workflows and context management.
 
@@ -88,18 +90,20 @@ An experimental AI workspace application designed for collaborative developer wo
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta) &nbsp;[![Status](https://img.shields.io/badge/ACTIVE_DEV-0EA5E9?style=flat)]()
+### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
+<img src="https://img.shields.io/badge/Status-Active_Development-0EA5E9?style=flat-square" />
 
 A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing.
 
 `C++` `JUCE` `VST3`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### [ClubLaptops](https://clublaptops.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/ARCHIVED-64748B?style=flat)]()
+### [ClubLaptops](https://clublaptops.vercel.app)
+<img src="https://img.shields.io/badge/Status-Archived-64748B?style=flat-square" />
 
 A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware.
 
