@@ -23,7 +23,7 @@ I build robust web applications, creative developer tools, and high-performance 
 
 ### [DrumVault](https://drumvault-aaron.vercel.app)
 
-A high-performance marketplace for producer-made sound design tools, samples, and drumkits featuring real-time authentication and secure file delivery.
+A high-performance marketplace for producer-made sound design tools, samples, and drumkits. Under active development.
 
 `Audio` `Supabase` `Vanilla JS`
 
@@ -52,7 +52,7 @@ A browser-based visual effects playground exploring retro graphics, shader effec
 
 ### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
 
-An experimental AI workspace application designed for collaborative developer workflows and context management.
+An experimental AI workspace application designed for collaborative developer workflows and context management. Under active development.
 
 `React` `TypeScript`
 
@@ -63,7 +63,7 @@ An experimental AI workspace application designed for collaborative developer wo
 
 ### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
 
-A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing.
+A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing. Under active development.
 
 `C++` `JUCE` `VST3`
 
@@ -72,7 +72,7 @@ A cross-platform audio plugin engineered in C++ using the JUCE framework for rea
 
 ### [ClubLaptops](https://clublaptops.vercel.app)
 
-A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware.
+A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware. Archived project.
 
 `TypeScript` `Vercel`
 
