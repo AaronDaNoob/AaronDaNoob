@@ -1,34 +1,38 @@
-<div align="center">
+# Aaron Lewis
 
+### Software Developer · Audio Engineer · Creator
 
-### Developer · Producer · Artist
-
-I build useful software, expressive interfaces, and tools for people who make things.
-
-[![Available for ideas](https://img.shields.io/badge/AVAILABLE_FOR-IDEAS-c9f26d?style=for-the-badge&labelColor=171714&color=c9f26d)](https://github.com/AaronDaNoob)
-
-</div>
+I build robust web applications, creative developer tools, and high-performance audio software. Focused on clean architecture, responsive interfaces, and practical problem solving.
 
 ---
 
-## Selected work
+## Technical Stack
+
+- **Languages & Core**: TypeScript, JavaScript, C++, HTML5, CSS3 / Modern CSS
+- **Frameworks & Libraries**: React, Next.js, JUCE, Node.js, Express
+- **Databases & Cloud**: Supabase, PostgreSQL, REST APIs, Vercel Edge Hosting
+- **Tools & Workflow**: Git, GitHub Actions, Web Audio API, Vite, Webpack
+
+---
+
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%">
 
-### [DrumVault ](https://drumvault-aaron.vercel.app)
+### [DrumVault](https://drumvault-aaron.vercel.app)
 
-A producer-first marketplace for discovering, previewing, and sharing drumkits, samples, and sound design tools.
+A high-performance marketplace for producer-made sound design tools, samples, and drumkits featuring real-time authentication and secure file delivery.
 
 `Audio` `Supabase` `Vanilla JS`
 
 </td>
 <td width="50%">
 
-### [QuizHub Beta ](https://quizhubbeta.vercel.app)
+### [QuizHub Beta](https://quizhubbeta.vercel.app)
 
-A study-focused quiz platform designed to make revision more interactive, organized, and enjoyable.
+An interactive quiz management and learning platform with structured question banks, review rendering, and scoring analytics.
 
 `EdTech` `JavaScript` `Vercel`
 
@@ -37,18 +41,18 @@ A study-focused quiz platform designed to make revision more interactive, organi
 <tr>
 <td width="50%">
 
-### [RetroVFX ](https://retrovfx.vercel.app)
+### [RetroVFX](https://retrovfx.vercel.app)
 
-A browser-based creative playground for experimenting with nostalgic visual effects and expressive motion.
+A browser-based visual effects playground exploring retro graphics, shader effects, and expressive DOM manipulation.
 
 `TypeScript` `Vercel`
 
 </td>
 <td width="50%">
 
-### [ClaudePool ](https://github.com/AaronDaNoob/ClaudePool-beta)
+### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
 
-An AI workspace project under active development, being shaped in public around focused creative and developer workflows.
+An experimental AI workspace application designed for collaborative developer workflows and context management.
 
 `React` `TypeScript`
 
@@ -57,18 +61,18 @@ An AI workspace project under active development, being shaped in public around 
 <tr>
 <td width="50%">
 
-### [MorphVST ](https://github.com/AaronDaNoob/MorphVST-beta)
+### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
 
-An audio plugin for creative sound shaping and morphing, currently under active development.
+A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing.
 
 `C++` `JUCE` `VST3`
 
 </td>
 <td width="50%">
 
-### [ClubLaptops ](https://clublaptops.vercel.app)
+### [ClubLaptops](https://clublaptops.vercel.app)
 
-A complete laptop and PC e-commerce experience built for browsing, comparing, and shopping tech with clarity.
+A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware.
 
 `TypeScript` `Vercel`
 
@@ -78,7 +82,7 @@ A complete laptop and PC e-commerce experience built for browsing, comparing, an
 
 ---
 
-## LeetCode
+## Problem Solving
 
 <div align="center">
 
@@ -88,10 +92,10 @@ A complete laptop and PC e-commerce experience built for browsing, comparing, an
 
 ---
 
-## Find me
+## Connect
 
 <div align="center">
 
-[LeetCode](https://leetcode.com/u/AaronLewis/) · [Instagram](https://www.instagram.com/prod_aaron/) · [DrumVault profile](https://drumvault-aaron.vercel.app/#/producer/prod_aaron) · [Elsewhere](https://guns.lol/prod_aaron)
+[LeetCode](https://leetcode.com/u/AaronLewis/) | [Instagram](https://www.instagram.com/prod_aaron/) | [DrumVault Profile](https://drumvault-aaron.vercel.app/#/producer/prod_aaron) | [Portfolio](https://guns.lol/prod_aaron)
 
 </div>
