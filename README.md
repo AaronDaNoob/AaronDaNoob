@@ -29,6 +29,7 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
   <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
   <img src="https://img.shields.io/badge/Solid_Edge-003366?style=flat-square" />
   <img src="https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Roblox_Studio-E31C2D?style=flat-square" />
   <img src="https://img.shields.io/badge/FL_Studio-FF6600?style=flat-square" />
   <img src="https://img.shields.io/badge/Ableton_Live-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/Logic_Pro-1D1D1F?style=flat-square" />
