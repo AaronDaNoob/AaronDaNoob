@@ -9,7 +9,8 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
 ## Technical Stack
 
 - **Languages & Core**: C, C++, Python, TypeScript, JavaScript, HTML5, CSS3
-- **Frameworks & Libraries**: React, Next.js, JUCE, Node.js, Express
+- **Audio & Game Engines**: FL Studio, Unity, Roblox Studio, JUCE
+- **Frameworks & Libraries**: React, Next.js, Node.js, Express
 - **Databases & Storage**: MySQL, PostgreSQL, Supabase
 - **Tools & 3D**: Blender, Git, GitHub Actions, Web Audio API, Vercel
 
