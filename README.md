@@ -14,6 +14,7 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/MicroPython-2B303B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Verilog-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AMD_Vivado-0071C5?style=for-the-badge" />
   <img src="https://img.shields.io/badge/KiCad-31648C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LTspice-B91C1C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cedar_Logic-4F46E5?style=for-the-badge" />
@@ -49,7 +50,7 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
 <td width="50%" valign="top">
 
 ### [DrumVault](https://drumvault-aaron.vercel.app)
-<img src="https://img.shields.io/badge/Status-Active_Development-0EA5E9?style=flat-square" />
+<sub>`ACTIVE DEVELOPMENT`</sub>
 
 A high-performance marketplace for producer-made sound design tools, samples, and drumkits.
 
@@ -59,7 +60,7 @@ A high-performance marketplace for producer-made sound design tools, samples, an
 <td width="50%" valign="top">
 
 ### [QuizHub Beta](https://quizhubbeta.vercel.app)
-<img src="https://img.shields.io/badge/Status-Stable-10B981?style=flat-square" />
+<sub>`STABLE`</sub>
 
 An interactive quiz management and learning platform with structured question banks, review rendering, and scoring analytics.
 
@@ -71,7 +72,7 @@ An interactive quiz management and learning platform with structured question ba
 <td width="50%" valign="top">
 
 ### [RetroVFX](https://retrovfx.vercel.app)
-<img src="https://img.shields.io/badge/Status-Active-6366F1?style=flat-square" />
+<sub>`ACTIVE`</sub>
 
 A browser-based visual effects playground exploring retro graphics, shader effects, and expressive DOM manipulation.
 
@@ -81,7 +82,7 @@ A browser-based visual effects playground exploring retro graphics, shader effec
 <td width="50%" valign="top">
 
 ### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
-<img src="https://img.shields.io/badge/Status-Active_Development-0EA5E9?style=flat-square" />
+<sub>`ACTIVE DEVELOPMENT`</sub>
 
 An experimental AI workspace application designed for collaborative developer workflows and context management.
 
@@ -93,7 +94,7 @@ An experimental AI workspace application designed for collaborative developer wo
 <td width="50%" valign="top">
 
 ### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
-<img src="https://img.shields.io/badge/Status-Active_Development-0EA5E9?style=flat-square" />
+<sub>`ACTIVE DEVELOPMENT`</sub>
 
 A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing.
 
@@ -103,7 +104,7 @@ A cross-platform audio plugin engineered in C++ using the JUCE framework for rea
 <td width="50%" valign="top">
 
 ### [ClubLaptops](https://clublaptops.vercel.app)
-<img src="https://img.shields.io/badge/Status-Archived-64748B?style=flat-square" />
+<sub>`ARCHIVED`</sub>
 
 A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware.
 
