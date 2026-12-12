@@ -96,6 +96,6 @@ A full-featured e-commerce platform for browsing, filtering, and comparing perso
 
 <div align="center">
 
-[LeetCode](https://leetcode.com/u/AaronLewis/) | [Instagram](https://www.instagram.com/prod_aaron/) | [DrumVault Profile](https://drumvault-aaron.vercel.app/#/producer/prod_aaron) | [Portfolio](https://guns.lol/prod_aaron)
+[LeetCode](https://leetcode.com/u/AaronLewis/) | [Instagram](https://www.instagram.com/prod_aaron/) | [DrumVault Profile](https://drumvault-aaron.vercel.app/#/producer/prod_aaron) | [Guns.lol](https://guns.lol/prod_aaron)
 
 </div>
