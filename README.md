@@ -130,6 +130,9 @@ A fully responsive e-commerce web application designed for browsing, filtering, 
 
 <div align="center">
 
-[LeetCode](https://leetcode.com/u/AaronLewis/) | [Instagram](https://www.instagram.com/prod_aaron/) | [DrumVault Profile](https://drumvault-aaron.vercel.app/#/producer/prod_aaron) | [Guns.lol](https://guns.lol/prod_aaron)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/AaronLewis/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/prod_aaron/)
+[![DrumVault](https://img.shields.io/badge/DrumVault-FF5A1F?style=for-the-badge&logo=soundcloud&logoColor=white)](https://drumvault-aaron.vercel.app/#/producer/prod_aaron)
+[![Guns.lol](https://img.shields.io/badge/Guns.lol-18181B?style=for-the-badge&logo=globe&logoColor=white)](https://guns.lol/prod_aaron)
 
 </div>
