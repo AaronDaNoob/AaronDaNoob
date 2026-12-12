@@ -2,7 +2,7 @@
 
 ### Audio Engineer · Producer · Software Developer
 
-Building high-performance audio tools, plugins, and web applications. Focused on sound design, clean software architecture, and immersive digital experiences.
+B.Tech student in Electronics and Communication Engineering. Building high-performance audio tools, plugins, and web applications with a foundation in signal processing and software architecture.
 
 ---
 
