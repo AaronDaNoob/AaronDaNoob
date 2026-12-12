@@ -1,6 +1,6 @@
 # Aaron Lewis
 
-### Software Developer · Audio Engineer · Creator
+### Software Developer · Audio Engineer · Producer
 
 I build robust web applications, creative developer tools, and high-performance audio software. Focused on clean architecture, responsive interfaces, and practical problem solving.
 
