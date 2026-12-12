@@ -2,7 +2,7 @@
 
 ### Audio Engineer · Producer · Software Developer
 
-B.Tech student in Electronics and Communication Engineering. Building high-performance audio tools, plugins, and web applications with a foundation in signal processing and software architecture.
+Electronics and Communication Engineering undergrad passionate about bridging hardware, software, and sound. Developing high-performance audio plugins, web applications, and immersive creative tools.
 
 ---
 
