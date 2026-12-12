@@ -48,16 +48,16 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
 <tr>
 <td width="50%">
 
-### [DrumVault](https://drumvault-aaron.vercel.app)
+### [DrumVault](https://drumvault-aaron.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/Status-Active_Development-3FCF8E?style=flat-square)]()
 
-A high-performance marketplace for producer-made sound design tools, samples, and drumkits. Under active development.
+A high-performance marketplace for producer-made sound design tools, samples, and drumkits.
 
 `Audio` `Supabase` `Vanilla JS`
 
 </td>
 <td width="50%">
 
-### [QuizHub Beta](https://quizhubbeta.vercel.app)
+### [QuizHub Beta](https://quizhubbeta.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/Status-Stable-6366F1?style=flat-square)]()
 
 An interactive quiz management and learning platform with structured question banks, review rendering, and scoring analytics.
 
@@ -68,7 +68,7 @@ An interactive quiz management and learning platform with structured question ba
 <tr>
 <td width="50%">
 
-### [RetroVFX](https://retrovfx.vercel.app)
+### [RetroVFX](https://retrovfx.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/Status-Active-3178C6?style=flat-square)]()
 
 A browser-based visual effects playground exploring retro graphics, shader effects, and expressive DOM manipulation.
 
@@ -77,9 +77,9 @@ A browser-based visual effects playground exploring retro graphics, shader effec
 </td>
 <td width="50%">
 
-### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
+### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta) &nbsp;[![Status](https://img.shields.io/badge/Status-Active_Development-3FCF8E?style=flat-square)]()
 
-An experimental AI workspace application designed for collaborative developer workflows and context management. Under active development.
+An experimental AI workspace application designed for collaborative developer workflows and context management.
 
 `React` `TypeScript`
 
@@ -88,18 +88,18 @@ An experimental AI workspace application designed for collaborative developer wo
 <tr>
 <td width="50%">
 
-### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
+### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta) &nbsp;[![Status](https://img.shields.io/badge/Status-Active_Development-3FCF8E?style=flat-square)]()
 
-A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing. Under active development.
+A cross-platform audio plugin engineered in C++ using the JUCE framework for real-time sound shaping and spectral morphing.
 
 `C++` `JUCE` `VST3`
 
 </td>
 <td width="50%">
 
-### [ClubLaptops](https://clublaptops.vercel.app)
+### [ClubLaptops](https://clublaptops.vercel.app) &nbsp;[![Status](https://img.shields.io/badge/Status-Archived-6B7280?style=flat-square)]()
 
-A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware. Archived project.
+A full-featured e-commerce platform for browsing, filtering, and comparing personal computing hardware.
 
 `TypeScript` `Vercel`
 
