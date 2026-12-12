@@ -12,6 +12,10 @@ B.Tech student in Electronics and Communication Engineering. Building high-perfo
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Verilog-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/KiCad-31648C?style=flat-square&logo=kicad&logoColor=white" />
+  <img src="https://img.shields.io/badge/LTspice-B91C1C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cedar_Logic-4F46E5?style=flat-square" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
