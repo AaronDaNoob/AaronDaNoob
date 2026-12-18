@@ -58,7 +58,7 @@ I work on software for music production, browser-based creative tools, and small
 
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
-<img src="https://img.shields.io/badge/Audio-8b5cf6?style=flat-square&logo=audacity&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=111827" /> <img src="https://img.shields.io/badge/Vanilla_JS-f7df1e?style=flat-square&logo=javascript&logoColor=111827" />
+<img src="https://skillicons.dev/icons?i=js,supabase" height="32" alt="JavaScript and Supabase" />
 
 </td>
 <td width="50%" valign="top">
@@ -68,7 +68,7 @@ A high-performance marketplace and digital storefront for producer-made sound de
 
 A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
-<img src="https://img.shields.io/badge/EdTech-6366f1?style=flat-square&logo=bookstack&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=111827" /> <img src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=js,html,vercel" height="32" alt="JavaScript, HTML, and Vercel" />
 
 </td>
 </tr>
@@ -80,7 +80,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
-<img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=ts,webgl,vercel" height="32" alt="TypeScript, WebGL, and Vercel" />
 
 </td>
 <td width="50%" valign="top">
@@ -90,7 +90,7 @@ An interactive browser graphics playground built for experimenting with nostalgi
 
 An experimental AI-powered workspace application built to streamline collaborative coding, context organization, and developer workflows.
 
-<img src="https://img.shields.io/badge/React-149eca?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=electron,react,ts" height="32" alt="Electron, React, and TypeScript" />
 
 </td>
 </tr>
@@ -102,7 +102,7 @@ An experimental AI-powered workspace application built to streamline collaborati
 
 A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-time spectral morphing and advanced sound shaping.
 
-<img src="https://img.shields.io/badge/C%2B%2B-00599c?style=flat-square&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/JUCE-222222?style=flat-square&logo=juce&logoColor=white" /> <img src="https://img.shields.io/badge/VST3-7c3aed?style=flat-square&logo=steinberg&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=cpp" height="32" alt="C plus plus" /> <img src="https://img.shields.io/badge/JUCE-2b2b2b?style=flat-square&logoColor=white" alt="JUCE" />
 
 </td>
 <td width="50%" valign="top">
@@ -112,7 +112,7 @@ A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-tim
 
 A fully responsive e-commerce web application designed for browsing, filtering, and comparing personal computing hardware.
 
-<img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=ts,react,vercel" height="32" alt="TypeScript, React, and Vercel" />
 
 </td>
 </tr>
