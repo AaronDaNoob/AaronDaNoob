@@ -81,19 +81,19 @@ jobs:
               text,
               "<!-- QUIZHUB_VISITS:START -->",
               "<!-- QUIZHUB_VISITS:END -->",
-              f"[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-{quizhub}-2563eb?style=flat-square)](https://quizhubbeta.vercel.app)",
+              f"[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-{quizhub}-5cb85c?style=flat-square)](https://quizhubbeta.vercel.app)",
           )
           text = replace_block(
               text,
               "<!-- RETROVFX_VISITS:START -->",
               "<!-- RETROVFX_VISITS:END -->",
-              f"[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-{retrovfx}-0f766e?style=flat-square)](https://retrovfx.vercel.app)",
+              f"[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-{retrovfx}-22c55e?style=flat-square)](https://retrovfx.vercel.app)",
           )
           text = replace_block(
               text,
               "<!-- DRUMVAULT_VISITS:START -->",
               "<!-- DRUMVAULT_VISITS:END -->",
-              f"[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-{drumvault}-8b5cf6?style=flat-square)](https://drumvault-aaron.vercel.app)",
+              f"[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-{drumvault}-3b82f6?style=flat-square)](https://drumvault-aaron.vercel.app)",
           )
           marker_start = "<!-- DAILY_PROFILE_UPDATE:START -->"
           marker_end = "<!-- DAILY_PROFILE_UPDATE:END -->"
