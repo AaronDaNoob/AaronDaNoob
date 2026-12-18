@@ -10,23 +10,7 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 
 <div align="center">
 
-**Languages**  
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" height="28" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="28" alt="C++" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="28" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="28" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="28" alt="JavaScript" />
-
-**Web & Backend**  
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="28" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" height="28" alt="CSS" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="28" alt="React" /> <img src="https://img.shields.io/badge/Next.js-2b2f36?style=for-the-badge&logo=nextdotjs&logoColor=white" height="28" alt="Next.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="28" alt="Node.js" />
-
-**Databases**  
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="28" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="28" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=111827" height="28" alt="Supabase" />
-
-**Creative & Game Dev**  
-<img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" height="28" alt="Blender" /> <img src="https://img.shields.io/badge/Unity-2b2f36?style=for-the-badge&logo=unity&logoColor=white" height="28" alt="Unity" /> <img src="https://img.shields.io/badge/Roblox_Studio-2b2f36?style=for-the-badge&logo=robloxstudio&logoColor=white" height="28" alt="Roblox Studio" />
-
-**Music Production**  
-<img src="https://img.shields.io/badge/FL_Studio-F7931E?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMiIgeT0iMyIgd2lkdGg9IjQuMiIgaGVpZ2h0PSI0LjIiIHJ4PSIxIi8%2BPHJlY3QgeD0iNy40IiB5PSIzIiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjQuMiIgcng9IjEiLz48cmVjdCB4PSIxMi44IiB5PSIzIiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjQuMiIgcng9IjEiLz48cmVjdCB4PSIxOC4yIiB5PSIzIiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjQuMiIgcng9IjEiLz48cmVjdCB4PSIyIiB5PSI5LjkiIHdpZHRoPSI0LjIiIGhlaWdodD0iNC4yIiByeD0iMSIvPjxyZWN0IHg9IjEyLjgiIHk9IjkuOSIgd2lkdGg9IjQuMiIgaGVpZ2h0PSI0LjIiIHJ4PSIxIi8%2BPHJlY3QgeD0iNy40IiB5PSIxNi44IiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjQuMiIgcng9IjEiLz48cmVjdCB4PSIxOC4yIiB5PSIxNi44IiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjQuMiIgcng9IjEiLz48L3N2Zz4%3D" height="28" alt="FL Studio" /> <img src="https://img.shields.io/badge/Ableton_Live-2b2f36?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMiIgeT0iOSIgd2lkdGg9IjIuNiIgaGVpZ2h0PSI2IiByeD0iMS4zIi8%2BPHJlY3QgeD0iNi42IiB5PSI1IiB3aWR0aD0iMi42IiBoZWlnaHQ9IjE0IiByeD0iMS4zIi8%2BPHJlY3QgeD0iMTEuMiIgeT0iMiIgd2lkdGg9IjIuNiIgaGVpZ2h0PSIyMCIgcng9IjEuMyIvPjxyZWN0IHg9IjE1LjgiIHk9IjYiIHdpZHRoPSIyLjYiIGhlaWdodD0iMTIiIHJ4PSIxLjMiLz48cmVjdCB4PSIyMC40IiB5PSI5LjUiIHdpZHRoPSIyLjYiIGhlaWdodD0iNSIgcng9IjEuMyIvPjwvc3ZnPg%3D%3D" height="28" alt="Ableton Live" /> <img src="https://img.shields.io/badge/Logic_Pro-555555?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="Logic Pro" />
-
-**Tools**  
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="28" alt="n8n" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="28" alt="Git" /> <img src="https://img.shields.io/badge/Vercel-2b2f36?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="Vercel" />
+<img src="assets/tech-stack.svg" width="830" alt="Technical stack covering languages, web and backend, databases, creative tools, music production, HDL, EDA, CAD, and developer tools." />
 
 </div>
 
