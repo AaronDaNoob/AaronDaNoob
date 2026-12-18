@@ -80,7 +80,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
-<img src="https://skillicons.dev/icons?i=ts,webgl,vercel" height="32" alt="TypeScript, WebGL, and Vercel" />
+<img src="https://skillicons.dev/icons?i=react,ts,webgl,vercel" height="32" alt="React, TypeScript, WebGL, and Vercel" />
 
 </td>
 <td width="50%" valign="top">
