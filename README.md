@@ -47,6 +47,10 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 
 Building tools that connect software engineering with music production, from browser-based creative utilities and producer platforms to desktop audio workflows.
 
+## What I Like Building
+
+I build tools where technical systems meet creative practice: fast interfaces, local-first media workflows, audio utilities, and focused products that make experimentation easier.
+
 ## Featured Projects
 
 <table>
