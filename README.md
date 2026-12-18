@@ -8,37 +8,35 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 
 ## Technical Stack
 
-<p>
-  <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /></a>
-  <a href="https://isocpp.org"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /></a>
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-  <a href="https://micropython.org"><img src="https://img.shields.io/badge/MicroPython-2B303B?style=for-the-badge" /></a>
-  <a href="https://en.wikipedia.org/wiki/Verilog"><img src="https://img.shields.io/badge/Verilog-6366F1?style=for-the-badge" /></a>
-  <a href="https://www.xilinx.com/products/design-tools/vivado.html"><img src="https://img.shields.io/badge/AMD_Vivado-0071C5?style=for-the-badge" /></a>
-  <a href="https://www.kicad.org"><img src="https://img.shields.io/badge/KiCad-31648C?style=for-the-badge" /></a>
-  <a href="https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html"><img src="https://img.shields.io/badge/LTspice-B91C1C?style=for-the-badge" /></a>
-  <a href="https://en.wikipedia.org/wiki/Cedar_Logic_Simulator"><img src="https://img.shields.io/badge/Cedar_Logic-4F46E5?style=for-the-badge" /></a>
-  <a href="https://appinventor.mit.edu"><img src="https://img.shields.io/badge/MIT_App_Inventor-9C27B0?style=for-the-badge" /></a>
-  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /></a>
-  <a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /></a>
-  <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /></a>
-  <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" /></a>
-  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" /></a>
-  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" /></a>
-  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" /></a>
-  <a href="https://www.blender.org"><img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" /></a>
-  <a href="https://www.sw.siemens.com/en-US/products/plm-software/solid-edge/"><img src="https://img.shields.io/badge/Solid_Edge-003366?style=for-the-badge" /></a>
-  <a href="https://unity.com"><img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" /></a>
-  <a href="https://create.roblox.com"><img src="https://img.shields.io/badge/Roblox_Studio-E31C2D?style=for-the-badge" /></a>
-  <a href="https://www.image-line.com"><img src="https://img.shields.io/badge/FL_Studio-FF6600?style=for-the-badge" /></a>
-  <a href="https://www.ableton.com"><img src="https://img.shields.io/badge/Ableton_Live-000000?style=for-the-badge" /></a>
-  <a href="https://www.apple.com/logic-pro/"><img src="https://img.shields.io/badge/Logic_Pro-1D1D1F?style=for-the-badge" /></a>
-  <a href="https://n8n.io"><img src="https://img.shields.io/badge/n8n-FF6584?style=for-the-badge" /></a>
-  <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /></a>
-  <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<p align="center">
+  <a href="https://en.cppreference.com/w/c"><img src="https://cdn.simpleicons.org/c/659ad2" width="40" height="40" alt="C" title="C" /></a>
+  <a href="https://isocpp.org"><img src="https://cdn.simpleicons.org/cplusplus/00599c" width="40" height="40" alt="C++" title="C++" /></a>
+  <a href="https://www.python.org"><img src="https://cdn.simpleicons.org/python/3776ab" width="40" height="40" alt="Python" title="Python" /></a>
+  <a href="https://micropython.org"><img src="https://cdn.simpleicons.org/micropython/2b2728" width="40" height="40" alt="MicroPython" title="MicroPython" /></a>
+  <a href="https://en.wikipedia.org/wiki/Verilog"><img src="https://cdn.simpleicons.org/verilog/8b5cf6" width="40" height="40" alt="Verilog" title="Verilog" /></a>
+  <a href="https://www.xilinx.com/products/design-tools/vivado.html"><img src="https://cdn.simpleicons.org/xilinx/e01f27" width="40" height="40" alt="AMD Vivado" title="AMD Vivado" /></a>
+  <a href="https://www.kicad.org"><img src="https://cdn.simpleicons.org/kicad/314cb6" width="40" height="40" alt="KiCad" title="KiCad" /></a>
+  <a href="https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html"><img src="https://cdn.simpleicons.org/ltspice/b91c1c" width="40" height="40" alt="LTspice" title="LTspice" /></a>
+  <a href="https://appinventor.mit.edu"><img src="https://cdn.simpleicons.org/mitappinventor/9c27b0" width="40" height="40" alt="MIT App Inventor" title="MIT App Inventor" /></a>
+  <a href="https://www.typescriptlang.org"><img src="https://cdn.simpleicons.org/typescript/3178c6" width="40" height="40" alt="TypeScript" title="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.simpleicons.org/javascript/f7df1e" width="40" height="40" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.simpleicons.org/html5/e34f26" width="40" height="40" alt="HTML5" title="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.simpleicons.org/css/1572b6" width="40" height="40" alt="CSS3" title="CSS3" /></a>
+  <a href="https://www.mysql.com"><img src="https://cdn.simpleicons.org/mysql/4479a1" width="40" height="40" alt="MySQL" title="MySQL" /></a>
+  <a href="https://www.postgresql.org"><img src="https://cdn.simpleicons.org/postgresql/4169e1" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" /></a>
+  <a href="https://supabase.com"><img src="https://cdn.simpleicons.org/supabase/3ecf8e" width="40" height="40" alt="Supabase" title="Supabase" /></a>
+  <a href="https://react.dev"><img src="https://cdn.simpleicons.org/react/61dafb" width="40" height="40" alt="React" title="React" /></a>
+  <a href="https://nextjs.org"><img src="https://cdn.simpleicons.org/nextdotjs/ffffff" width="40" height="40" alt="Next.js" title="Next.js" /></a>
+  <a href="https://nodejs.org"><img src="https://cdn.simpleicons.org/nodedotjs/339933" width="40" height="40" alt="Node.js" title="Node.js" /></a>
+  <a href="https://www.blender.org"><img src="https://cdn.simpleicons.org/blender/f5792a" width="40" height="40" alt="Blender" title="Blender" /></a>
+  <a href="https://unity.com"><img src="https://cdn.simpleicons.org/unity/ffffff" width="40" height="40" alt="Unity" title="Unity" /></a>
+  <a href="https://create.roblox.com"><img src="https://cdn.simpleicons.org/roblox/e31c2d" width="40" height="40" alt="Roblox Studio" title="Roblox Studio" /></a>
+  <a href="https://www.image-line.com"><img src="https://cdn.simpleicons.org/flstudio/fb8c00" width="40" height="40" alt="FL Studio" title="FL Studio" /></a>
+  <a href="https://www.ableton.com"><img src="https://cdn.simpleicons.org/ableton/000000" width="40" height="40" alt="Ableton Live" title="Ableton Live" /></a>
+  <a href="https://www.apple.com/logic-pro/"><img src="https://cdn.simpleicons.org/logicpro/ffffff" width="40" height="40" alt="Logic Pro" title="Logic Pro" /></a>
+  <a href="https://n8n.io"><img src="https://cdn.simpleicons.org/n8n/ff6584" width="40" height="40" alt="n8n" title="n8n" /></a>
+  <a href="https://git-scm.com"><img src="https://cdn.simpleicons.org/git/f05032" width="40" height="40" alt="Git" title="Git" /></a>
+  <a href="https://vercel.com"><img src="https://cdn.simpleicons.org/vercel/ffffff" width="40" height="40" alt="Vercel" title="Vercel" /></a>
 </p>
 
 ---
