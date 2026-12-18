@@ -58,7 +58,7 @@ I work on software for music production, browser-based creative tools, and small
 
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
-<img src="https://skillicons.dev/icons?i=js,supabase" height="32" alt="JavaScript and Supabase" />
+<img src="https://skillicons.dev/icons?i=js,supabase,vercel" height="32" alt="JavaScript, Supabase, and Vercel" />
 
 </td>
 <td width="50%" valign="top">
