@@ -15,27 +15,60 @@ jobs:
       - name: Check out profile
         uses: actions/checkout@v4
 
-      - name: Update activity timestamp
+      - name: Update profile metrics
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python - <<'PY'
+          import json
+          import os
+          import urllib.parse
+          import urllib.request
           from datetime import datetime, timezone
           from pathlib import Path
+
           path = Path("README.md")
           text = path.read_text(encoding="utf-8")
+          token = os.environ["GH_TOKEN"]
+
+          def github_count(owner, repo, query):
+              url = f"https://api.github.com/repos/{owner}/{repo}/traffic/{query}"
+              request = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(request) as response:
+                  data = json.load(response)
+              return data.get("count", 0)
+
+          def replace_block(text, start, end, content):
+              block = f"{start}\n{content}\n{end}"
+              if start in text and end in text:
+                  before = text.split(start, 1)[0]
+                  after = text.split(end, 1)[1]
+                  return before + block + after
+              return text
+
+          quizhub = github_count("AaronDaNoob", "quizhubbeta", "views")
+          retrovfx = github_count("AaronDaNoob", "retrovfx", "views")
+          text = replace_block(
+              text,
+              "<!-- QUIZHUB_VISITS:START -->",
+              "<!-- QUIZHUB_VISITS:END -->",
+              f"[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-{quizhub}-2563eb?style=flat-square)](https://quizhubbeta.vercel.app)",
+          )
+          text = replace_block(
+              text,
+              "<!-- RETROVFX_VISITS:START -->",
+              "<!-- RETROVFX_VISITS:END -->",
+              f"[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-{retrovfx}-0f766e?style=flat-square)](https://retrovfx.vercel.app)",
+          )
           marker_start = "<!-- DAILY_PROFILE_UPDATE:START -->"
           marker_end = "<!-- DAILY_PROFILE_UPDATE:END -->"
-          block = (
-              f"{marker_start}\n"
-              f"Profile activity refreshed: {datetime.now(timezone.utc):%Y-%m-%d} UTC\n"
-              f"{marker_end}"
+          text = replace_block(
+              text,
+              marker_start,
+              marker_end,
+              f"Profile activity refreshed: {datetime.now(timezone.utc):%Y-%m-%d} UTC",
           )
-          if marker_start in text and marker_end in text:
-              before = text.split(marker_start, 1)[0]
-              after = text.split(marker_end, 1)[1]
-              text = before + block + after
-          else:
-              text = text.rstrip() + "\n\n" + block + "\n"
           path.write_text(text, encoding="utf-8")
           PY
 
@@ -44,5 +77,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || git commit -m "chore: refresh profile activity"
+          git diff --cached --quiet || git commit -m "chore: refresh profile metrics"
           git push
