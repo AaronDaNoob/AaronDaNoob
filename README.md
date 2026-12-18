@@ -68,7 +68,7 @@ A high-performance marketplace and digital storefront for producer-made sound de
 
 A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
-<img src="https://skillicons.dev/icons?i=js,html,vercel" height="32" alt="JavaScript, HTML, and Vercel" />
+<img src="https://skillicons.dev/icons?i=js,html,supabase,vercel" height="32" alt="JavaScript, HTML, Supabase, and Vercel" />
 
 </td>
 </tr>
@@ -80,7 +80,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
-<img src="https://skillicons.dev/icons?i=react,ts,webgl,vercel" height="32" alt="React, TypeScript, WebGL, and Vercel" />
+<img src="https://skillicons.dev/icons?i=react,ts,webgl,supabase,vercel" height="32" alt="React, TypeScript, WebGL, Supabase, and Vercel" />
 
 </td>
 <td width="50%" valign="top">
