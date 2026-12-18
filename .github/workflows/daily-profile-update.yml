@@ -47,7 +47,7 @@ jobs:
                   return before + block + after
               return text
 
-          quizhub = "14.35K"
+          quizhub = "14%2C606"
           retrovfx = "256"
           drumvault = "1"
           text = replace_block(

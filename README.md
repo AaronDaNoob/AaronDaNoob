@@ -44,7 +44,7 @@ A high-performance marketplace and digital storefront for producer-made sound de
 A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
 <!-- QUIZHUB_VISITS:START -->
-[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-14.35K-2563eb?style=flat-square)](https://quizhubbeta.vercel.app)
+[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-14%2C606-2563eb?style=flat-square)](https://quizhubbeta.vercel.app)
 <!-- QUIZHUB_VISITS:END -->
 
 <img src="https://skillicons.dev/icons?i=js,html,supabase,vercel" height="32" alt="JavaScript, HTML, Supabase, and Vercel" />
