@@ -102,7 +102,7 @@ An experimental AI-powered workspace application built to streamline collaborati
 
 A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-time spectral morphing and advanced sound shaping.
 
-<img src="https://skillicons.dev/icons?i=cpp" height="32" alt="C plus plus" /> <img src="https://img.shields.io/badge/JUCE-2b2b2b?style=flat-square&logoColor=white" alt="JUCE" />
+<img src="https://skillicons.dev/icons?i=cpp" height="32" alt="C plus plus" /> <img src="https://cdn.simpleicons.org/juce/ffffff" width="32" height="32" alt="JUCE" />
 
 </td>
 <td width="50%" valign="top">
