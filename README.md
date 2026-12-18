@@ -80,7 +80,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
-<img src="https://skillicons.dev/icons?i=react,ts,webgl,supabase,vercel" height="32" alt="React, TypeScript, WebGL, Supabase, and Vercel" />
+<img src="https://cdn.simpleicons.org/react/61dafb" width="28" height="28" alt="React" /> <img src="https://cdn.simpleicons.org/typescript/3178c6" width="28" height="28" alt="TypeScript" /> <img src="https://cdn.simpleicons.org/webgl/990000" width="28" height="28" alt="WebGL" /> <img src="https://cdn.simpleicons.org/supabase/3ecf8e" width="28" height="28" alt="Supabase" /> <img src="https://cdn.simpleicons.org/vercel/ffffff" width="28" height="28" alt="Vercel" />
 
 </td>
 <td width="50%" valign="top">
