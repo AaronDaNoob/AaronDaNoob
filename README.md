@@ -44,7 +44,7 @@ A high-performance marketplace and digital storefront for producer-made sound de
 A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
 <!-- QUIZHUB_VISITS:START -->
-[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-14%2C607-2563eb?style=flat-square)](https://quizhubbeta.vercel.app)
+[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-14607-2563eb?style=flat-square)](https://quizhubbeta.vercel.app)
 <!-- QUIZHUB_VISITS:END -->
 
 <img src="https://skillicons.dev/icons?i=js,html,supabase,vercel" height="32" alt="JavaScript, HTML, Supabase, and Vercel" />
@@ -60,7 +60,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
 <!-- RETROVFX_VISITS:START -->
-[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-257-0f766e?style=flat-square)](https://retrovfx.vercel.app)
+[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-259-0f766e?style=flat-square)](https://retrovfx.vercel.app)
 <!-- RETROVFX_VISITS:END -->
 
 <img src="https://cdn.simpleicons.org/react/61dafb" width="28" height="28" alt="React" /> <img src="https://cdn.simpleicons.org/typescript/3178c6" width="28" height="28" alt="TypeScript" /> <img src="https://cdn.simpleicons.org/webgl/990000" width="28" height="28" alt="WebGL" /> <img src="https://cdn.simpleicons.org/supabase/3ecf8e" width="28" height="28" alt="Supabase" /> <img src="https://cdn.simpleicons.org/vercel/ffffff" width="28" height="28" alt="Vercel" />
