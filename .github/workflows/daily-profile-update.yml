@@ -47,8 +47,8 @@ jobs:
                   return before + block + after
               return text
 
-          quizhub = "13.9k"
-          retrovfx = "live"
+          quizhub = "14.35K"
+          retrovfx = "256"
           text = replace_block(
               text,
               "<!-- QUIZHUB_VISITS:START -->",
