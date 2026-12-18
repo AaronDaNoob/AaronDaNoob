@@ -1,0 +1,48 @@
+name: Daily profile update
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+
+      - name: Update activity timestamp
+        shell: bash
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          path = Path("README.md")
+          text = path.read_text(encoding="utf-8")
+          marker_start = "<!-- DAILY_PROFILE_UPDATE:START -->"
+          marker_end = "<!-- DAILY_PROFILE_UPDATE:END -->"
+          block = (
+              f"{marker_start}\n"
+              f"Profile activity refreshed: {datetime.now(timezone.utc):%Y-%m-%d} UTC\n"
+              f"{marker_end}"
+          )
+          if marker_start in text and marker_end in text:
+              before = text.split(marker_start, 1)[0]
+              after = text.split(marker_end, 1)[1]
+              text = before + block + after
+          else:
+              text = text.rstrip() + "\n\n" + block + "\n"
+          path.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Commit daily update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: refresh profile activity"
+          git push
