@@ -45,11 +45,7 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 
 ## Current Focus
 
-Building tools that connect software engineering with music production, from browser-based creative utilities and producer platforms to desktop audio workflows.
-
-## What I Like Building
-
-I build tools where technical systems meet creative practice: fast interfaces, local-first media workflows, audio utilities, and focused products that make experimentation easier.
+I work on software for music production, browser-based creative tools, and small products that make technical workflows easier to use.
 
 ## Featured Projects
 
