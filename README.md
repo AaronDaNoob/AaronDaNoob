@@ -43,6 +43,10 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 
 ---
 
+## Current Focus
+
+Building tools that connect software engineering with music production, from browser-based creative utilities and producer platforms to desktop audio workflows.
+
 ## Featured Projects
 
 <table>
