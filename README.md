@@ -10,14 +10,14 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 
 <p align="center">
   <a href="https://en.cppreference.com/w/c"><img src="https://cdn.simpleicons.org/c/659ad2" width="40" height="40" alt="C" title="C" /></a>
-  <a href="https://isocpp.org"><img src="https://cdn.simpleicons.org/cplusplus/00599c" width="40" height="40" alt="C++" title="C++" /></a>
+  <a href="https://isocpp.org"><img src="https://cdn.simpleicons.org/cpp/00599c" width="40" height="40" alt="C++" title="C++" /></a>
   <a href="https://www.python.org"><img src="https://cdn.simpleicons.org/python/3776ab" width="40" height="40" alt="Python" title="Python" /></a>
   <a href="https://micropython.org"><img src="https://cdn.simpleicons.org/micropython/2b2728" width="40" height="40" alt="MicroPython" title="MicroPython" /></a>
   <a href="https://en.wikipedia.org/wiki/Verilog"><img src="https://cdn.simpleicons.org/verilog/8b5cf6" width="40" height="40" alt="Verilog" title="Verilog" /></a>
-  <a href="https://www.xilinx.com/products/design-tools/vivado.html"><img src="https://cdn.simpleicons.org/xilinx/e01f27" width="40" height="40" alt="AMD Vivado" title="AMD Vivado" /></a>
+  <a href="https://www.xilinx.com/products/design-tools/vivado.html"><img src="https://cdn.simpleicons.org/xilinx/ffffff" width="40" height="40" alt="AMD Vivado" title="AMD Vivado" /></a>
   <a href="https://www.kicad.org"><img src="https://cdn.simpleicons.org/kicad/314cb6" width="40" height="40" alt="KiCad" title="KiCad" /></a>
-  <a href="https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html"><img src="https://cdn.simpleicons.org/ltspice/b91c1c" width="40" height="40" alt="LTspice" title="LTspice" /></a>
-  <a href="https://appinventor.mit.edu"><img src="https://cdn.simpleicons.org/mitappinventor/9c27b0" width="40" height="40" alt="MIT App Inventor" title="MIT App Inventor" /></a>
+  <a href="https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html"><img src="https://cdn.simpleicons.org/ltspice/ffffff" width="40" height="40" alt="LTspice" title="LTspice" /></a>
+  <a href="https://appinventor.mit.edu"><img src="https://cdn.simpleicons.org/mitappinventor/ffffff" width="40" height="40" alt="MIT App Inventor" title="MIT App Inventor" /></a>
   <a href="https://www.typescriptlang.org"><img src="https://cdn.simpleicons.org/typescript/3178c6" width="40" height="40" alt="TypeScript" title="TypeScript" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.simpleicons.org/javascript/f7df1e" width="40" height="40" alt="JavaScript" title="JavaScript" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.simpleicons.org/html5/e34f26" width="40" height="40" alt="HTML5" title="HTML5" /></a>
