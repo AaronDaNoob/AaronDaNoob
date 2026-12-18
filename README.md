@@ -54,7 +54,7 @@ I work on software for music production, browser-based creative tools, and small
 <td width="50%" valign="top">
 
 ### [DrumVault](https://drumvault-aaron.vercel.app)
-<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" /> <img src="https://img.shields.io/badge/STARTED-Nov_2026-6b7280?style=flat-square&labelColor=374151" />
+<img src="https://img.shields.io/badge/BUILDING-3b82f6?style=flat-square&labelColor=1e3a8a" /> <img src="https://img.shields.io/badge/STARTED-Nov_2026-6b7280?style=flat-square&labelColor=374151" />
 
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
@@ -76,7 +76,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 <td width="50%" valign="top">
 
 ### [RetroVFX](https://retrovfx.vercel.app)
-<img src="https://img.shields.io/badge/ACTIVE-5bc0de?style=flat-square&labelColor=236b82" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-6b7280?style=flat-square&labelColor=374151" />
+<img src="https://img.shields.io/badge/ACTIVE-22c55e?style=flat-square&labelColor=166534" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-6b7280?style=flat-square&labelColor=374151" />
 
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
@@ -86,7 +86,7 @@ An interactive browser graphics playground built for experimenting with nostalgi
 <td width="50%" valign="top">
 
 ### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
-<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-6b7280?style=flat-square&labelColor=374151" />
+<img src="https://img.shields.io/badge/BUILDING-3b82f6?style=flat-square&labelColor=1e3a8a" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-6b7280?style=flat-square&labelColor=374151" />
 
 An experimental AI-powered workspace application built to streamline collaborative coding, context organization, and developer workflows.
 
@@ -98,7 +98,7 @@ An experimental AI-powered workspace application built to streamline collaborati
 <td width="50%" valign="top">
 
 ### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
-<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" /> <img src="https://img.shields.io/badge/STARTED-Oct_2026-6b7280?style=flat-square&labelColor=374151" />
+<img src="https://img.shields.io/badge/BUILDING-3b82f6?style=flat-square&labelColor=1e3a8a" /> <img src="https://img.shields.io/badge/STARTED-Oct_2026-6b7280?style=flat-square&labelColor=374151" />
 
 A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-time spectral morphing and advanced sound shaping.
 
