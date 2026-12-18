@@ -72,7 +72,7 @@ jobs:
               except Exception:
                   return fallback
 
-          quizhub = website_visits("https://quizhubbeta.vercel.app", "14%2C606")
+          quizhub = supabase_visits("https://bhjmpdzuhlzacrnebbwr.supabase.co", "sb_publishable_YP6a0URy0mEM5Mo9GPEC8g_D0lA3LF-", "14%2C607")
           retrovfx = supabase_visits("https://bhjmpdzuhlzacrnebbwr.supabase.co", "sb_publishable_YP6a0URy0mEM5Mo9GPEC8g_D0lA3LF-", "256")
           drumvault = supabase_visits("https://pkhsebaenfmbosvxczqe.supabase.co", "sb_publishable_Qicye4ZryZLruoAMtho60g_rBZDzR0o", "1")
           text = replace_block(
