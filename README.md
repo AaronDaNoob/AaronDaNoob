@@ -54,8 +54,7 @@ I work on software for music production, browser-based creative tools, and small
 <td width="50%" valign="top">
 
 ### [DrumVault](https://drumvault-aaron.vercel.app)
-<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" />  
-*Started November 2026*
+<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" /> <img src="https://img.shields.io/badge/STARTED-Nov_2026-6b7280?style=flat-square&labelColor=374151" />
 
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
@@ -65,8 +64,7 @@ A high-performance marketplace and digital storefront for producer-made sound de
 <td width="50%" valign="top">
 
 ### [QuizHub Beta](https://quizhubbeta.vercel.app)
-<img src="https://img.shields.io/badge/STABLE-5cb85c?style=flat-square&labelColor=2f6f3e" />  
-*Started October 2025*
+<img src="https://img.shields.io/badge/STABLE-5cb85c?style=flat-square&labelColor=2f6f3e" /> <img src="https://img.shields.io/badge/STARTED-Oct_2025-6b7280?style=flat-square&labelColor=374151" />
 
 A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
@@ -78,8 +76,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 <td width="50%" valign="top">
 
 ### [RetroVFX](https://retrovfx.vercel.app)
-<img src="https://img.shields.io/badge/ACTIVE-5bc0de?style=flat-square&labelColor=236b82" />  
-*Started December 2026*
+<img src="https://img.shields.io/badge/ACTIVE-5bc0de?style=flat-square&labelColor=236b82" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-6b7280?style=flat-square&labelColor=374151" />
 
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
@@ -89,8 +86,7 @@ An interactive browser graphics playground built for experimenting with nostalgi
 <td width="50%" valign="top">
 
 ### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
-<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" />  
-*Started December 2026*
+<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-6b7280?style=flat-square&labelColor=374151" />
 
 An experimental AI-powered workspace application built to streamline collaborative coding, context organization, and developer workflows.
 
@@ -102,8 +98,7 @@ An experimental AI-powered workspace application built to streamline collaborati
 <td width="50%" valign="top">
 
 ### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
-<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" />  
-*Started October 2026*
+<img src="https://img.shields.io/badge/BUILDING-f0ad4e?style=flat-square&labelColor=7a4b12" /> <img src="https://img.shields.io/badge/STARTED-Oct_2026-6b7280?style=flat-square&labelColor=374151" />
 
 A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-time spectral morphing and advanced sound shaping.
 
@@ -113,8 +108,7 @@ A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-tim
 <td width="50%" valign="top">
 
 ### [ClubLaptops](https://clublaptops.vercel.app)
-<img src="https://img.shields.io/badge/ARCHIVED-9aa4b2?style=flat-square&labelColor=59636e" />  
-*Started November 2021*
+<img src="https://img.shields.io/badge/ARCHIVED-9aa4b2?style=flat-square&labelColor=59636e" /> <img src="https://img.shields.io/badge/STARTED-Nov_2021-6b7280?style=flat-square&labelColor=374151" />
 
 A fully responsive e-commerce web application designed for browsing, filtering, and comparing personal computing hardware.
 
