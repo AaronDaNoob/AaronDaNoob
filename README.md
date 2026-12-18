@@ -24,11 +24,11 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
   <a href="https://nodejs.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" /></a>
   <a href="https://www.blender.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" height="40" alt="Blender" title="Blender" /></a>
   <a href="https://unity.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="40" height="40" alt="Unity" title="Unity" /></a>
-  <a href="https://create.roblox.com"><img src="https://cdn.simpleicons.org/roblox/ffffff" width="40" height="40" alt="Roblox Studio" title="Roblox Studio" /></a>
-  <a href="https://www.image-line.com"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/flstudio.svg" width="40" height="40" alt="FL Studio" title="FL Studio" /></a>
-  <a href="https://www.ableton.com"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/ableton.svg" width="40" height="40" alt="Ableton Live" title="Ableton Live" /></a>
-  <a href="https://www.apple.com/logic-pro/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/logicpro.svg" width="40" height="40" alt="Logic Pro" title="Logic Pro" /></a>
-  <a href="https://n8n.io"><img src="https://cdn.simpleicons.org/n8n/ff6584" width="40" height="40" alt="n8n" title="n8n" /></a>
+  <a href="https://create.roblox.com"><img src="https://img.shields.io/badge/Roblox_Studio-232323?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio" title="Roblox Studio" /></a>
+  <a href="https://www.image-line.com"><img src="https://img.shields.io/badge/FL_Studio-e86a00?style=for-the-badge&logo=flstudio&logoColor=white" alt="FL Studio" title="FL Studio" /></a>
+  <a href="https://www.ableton.com"><img src="https://img.shields.io/badge/Ableton_Live-111111?style=for-the-badge&logo=ableton&logoColor=white" alt="Ableton Live" title="Ableton Live" /></a>
+  <a href="https://www.apple.com/logic-pro/"><img src="https://img.shields.io/badge/Logic_Pro-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Logic Pro" title="Logic Pro" /></a>
+  <a href="https://n8n.io"><img src="https://img.shields.io/badge/n8n-ea4b71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" title="n8n" /></a>
   <a href="https://git-scm.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" /></a>
   <a href="https://vercel.com"><img src="https://cdn.simpleicons.org/vercel/ffffff" width="40" height="40" alt="Vercel" title="Vercel" /></a>
 </p>
