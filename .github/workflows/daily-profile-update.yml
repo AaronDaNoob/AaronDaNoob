@@ -59,10 +59,12 @@ jobs:
               except Exception:
                   return fallback
 
-          def supabase_visits(base_url, key, fallback):
+          def supabase_visits(base_url, key, table_or_fallback):
               try:
+                  table = table_or_fallback if not table_or_fallback.isdigit() else "visit_events"
+                  fallback = table_or_fallback if table_or_fallback.isdigit() else "0"
                   request = urllib.request.Request(
-                      f"{base_url}/rest/v1/visit_events?select=id",
+                      f"{base_url}/rest/v1/{table}?select=id",
                       headers={"apikey": key, "Authorization": f"Bearer {key}", "Prefer": "count=exact"},
                   )
                   with urllib.request.urlopen(request, timeout=20) as response:
@@ -72,7 +74,7 @@ jobs:
               except Exception:
                   return fallback
 
-          quizhub = str(14607 + int(supabase_visits("https://bhjmpdzuhlzacrnebbwr.supabase.co", "sb_publishable_YP6a0URy0mEM5Mo9GPEC8g_D0lA3LF-", "0"))).replace(",", "%2C")
+          quizhub = str(14607 + int(supabase_visits("https://bhjmpdzuhlzacrnebbwr.supabase.co", "sb_publishable_YP6a0URy0mEM5Mo9GPEC8g_D0lA3LF-", "quizhub_visit_events"))).replace(",", "%2C")
           retrovfx = supabase_visits("https://bhjmpdzuhlzacrnebbwr.supabase.co", "sb_publishable_YP6a0URy0mEM5Mo9GPEC8g_D0lA3LF-", "256")
           drumvault = supabase_visits("https://pkhsebaenfmbosvxczqe.supabase.co", "sb_publishable_Qicye4ZryZLruoAMtho60g_rBZDzR0o", "49")
           text = replace_block(
