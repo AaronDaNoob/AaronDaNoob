@@ -66,7 +66,7 @@ A high-performance marketplace and digital storefront for producer-made sound de
 
 ### [QuizHub Beta](https://quizhubbeta.vercel.app)
 <img src="https://img.shields.io/badge/STABLE-5cb85c?style=flat-square&labelColor=2f6f3e" />  
-*Started February 2026*
+*Started October 2025*
 
 A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
