@@ -25,9 +25,9 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
   <a href="https://www.blender.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" height="40" alt="Blender" title="Blender" /></a>
   <a href="https://unity.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="40" height="40" alt="Unity" title="Unity" /></a>
   <a href="https://create.roblox.com"><img src="https://cdn.simpleicons.org/roblox/ffffff" width="40" height="40" alt="Roblox Studio" title="Roblox Studio" /></a>
-  <a href="https://www.image-line.com"><img src="https://cdn.simpleicons.org/flstudio/fb8c00" width="40" height="40" alt="FL Studio" title="FL Studio" /></a>
-  <a href="https://www.ableton.com"><img src="https://cdn.simpleicons.org/ableton/ffffff" width="40" height="40" alt="Ableton Live" title="Ableton Live" /></a>
-  <a href="https://www.apple.com/logic-pro/"><img src="https://cdn.simpleicons.org/logicpro/ffffff" width="40" height="40" alt="Logic Pro" title="Logic Pro" /></a>
+  <a href="https://www.image-line.com"><img src="https://cdn.simpleicons.org/flstudio/e86a00" width="40" height="40" alt="FL Studio" title="FL Studio" /></a>
+  <a href="https://www.ableton.com"><img src="https://cdn.simpleicons.org/ableton/1f2937" width="40" height="40" alt="Ableton Live" title="Ableton Live" /></a>
+  <a href="https://www.apple.com/logic-pro/"><img src="https://cdn.simpleicons.org/logicpro/374151" width="40" height="40" alt="Logic Pro" title="Logic Pro" /></a>
   <a href="https://n8n.io"><img src="https://cdn.simpleicons.org/n8n/ff6584" width="40" height="40" alt="n8n" title="n8n" /></a>
   <a href="https://git-scm.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" /></a>
   <a href="https://vercel.com"><img src="https://cdn.simpleicons.org/vercel/ffffff" width="40" height="40" alt="Vercel" title="Vercel" /></a>
