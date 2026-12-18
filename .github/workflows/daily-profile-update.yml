@@ -29,7 +29,9 @@ jobs:
           from pathlib import Path
 
           path = Path("README.md")
+          history_path = Path("VISIT_HISTORY.md")
           text = path.read_text(encoding="utf-8")
+          history = history_path.read_text(encoding="utf-8") if history_path.exists() else "# Project Visit History\n\n| Date (UTC) | QuizHub Beta | RetroVFX | DrumVault |\n| --- | ---: | ---: | ---: |\n"
           def supabase_count(url, key, table):
               request = urllib.request.Request(
                   f"{url}/rest/v1/{table}?select=id",
@@ -76,6 +78,10 @@ jobs:
               marker_end,
               f"Profile activity refreshed: {datetime.now(timezone.utc):%Y-%m-%d} UTC",
           )
+          today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          if f"| {today} |" not in history:
+              history += f"| {today} | {quizhub.replace('%2C', ',')} | {retrovfx} | {drumvault} |\n"
+          history_path.write_text(history, encoding="utf-8")
           path.write_text(text, encoding="utf-8")
           PY
 
