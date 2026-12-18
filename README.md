@@ -8,30 +8,27 @@ Electronics and Communication Engineering undergrad passionate about bridging ha
 
 ## Technical Stack
 
-<p align="center">
-  <a href="https://en.cppreference.com/w/c"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" height="40" alt="C" title="C" /></a>
-  <a href="https://isocpp.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++" /></a>
-  <a href="https://www.python.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" /></a>
-  <a href="https://www.typescriptlang.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3" /></a>
-  <a href="https://www.mysql.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL" /></a>
-  <a href="https://www.postgresql.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" /></a>
-  <a href="https://supabase.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="40" height="40" alt="Supabase" title="Supabase" /></a>
-  <a href="https://react.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" /></a>
-  <a href="https://nextjs.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" /></a>
-  <a href="https://nodejs.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" /></a>
-  <a href="https://www.blender.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" height="40" alt="Blender" title="Blender" /></a>
-  <a href="https://unity.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="40" height="40" alt="Unity" title="Unity" /></a>
-  <a href="https://create.roblox.com"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/roblox.svg" width="40" height="40" alt="Roblox Studio" title="Roblox Studio" /></a>
-  <a href="https://www.image-line.com"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flstudio.svg" width="40" height="40" alt="FL Studio" title="FL Studio" /></a>
-  <a href="https://www.ableton.com"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/ableton.svg" width="40" height="40" alt="Ableton Live" title="Ableton Live" /></a>
-  <a href="https://www.apple.com/logic-pro/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/logicpro.svg" width="40" height="40" alt="Logic Pro" title="Logic Pro" /></a>
-  <a href="https://n8n.io"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/n8n.svg" width="40" height="40" alt="n8n" title="n8n" /></a>
-  <a href="https://git-scm.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" /></a>
-  <a href="https://vercel.com"><img src="https://cdn.simpleicons.org/vercel/ffffff" width="40" height="40" alt="Vercel" title="Vercel" /></a>
-</p>
+<div align="center">
+
+**Languages**  
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" height="40" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40" alt="C++" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="40" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40" alt="JavaScript" />
+
+**Web & Backend**  
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="40" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="40" alt="CSS3" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="40" alt="React" /> <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" height="40" alt="Next.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="40" alt="Node.js" />
+
+**Databases**  
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="40" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="40" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=111827" height="40" alt="Supabase" />
+
+**Creative & Game Dev**  
+<img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" height="40" alt="Blender" /> <img src="https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white" height="40" alt="Unity" /> <img src="https://img.shields.io/badge/Roblox_Studio-232323?style=for-the-badge&logo=roblox&logoColor=white" height="40" alt="Roblox Studio" />
+
+**Music Production**  
+<img src="https://img.shields.io/badge/FL_Studio-F7931E?style=for-the-badge&logoColor=white" height="40" alt="FL Studio" /> <img src="https://img.shields.io/badge/Ableton_Live-111111?style=for-the-badge&logoColor=white" height="40" alt="Ableton Live" /> <img src="https://img.shields.io/badge/Logic_Pro-555555?style=for-the-badge&logo=apple&logoColor=white" height="40" alt="Logic Pro" />
+
+**Tools**  
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="40" alt="n8n" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="40" alt="Git" /> <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white" height="40" alt="Vercel" />
+
+</div>
 
 ---
 
