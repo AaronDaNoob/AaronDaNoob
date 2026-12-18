@@ -74,7 +74,7 @@ jobs:
 
           quizhub = supabase_visits("https://bhjmpdzuhlzacrnebbwr.supabase.co", "sb_publishable_YP6a0URy0mEM5Mo9GPEC8g_D0lA3LF-", "14%2C607")
           retrovfx = supabase_visits("https://bhjmpdzuhlzacrnebbwr.supabase.co", "sb_publishable_YP6a0URy0mEM5Mo9GPEC8g_D0lA3LF-", "256")
-          drumvault = supabase_visits("https://pkhsebaenfmbosvxczqe.supabase.co", "sb_publishable_Qicye4ZryZLruoAMtho60g_rBZDzR0o", "1")
+          drumvault = supabase_visits("https://pkhsebaenfmbosvxczqe.supabase.co", "sb_publishable_Qicye4ZryZLruoAMtho60g_rBZDzR0o", "49")
           text = replace_block(
               text,
               "<!-- QUIZHUB_VISITS:START -->",
