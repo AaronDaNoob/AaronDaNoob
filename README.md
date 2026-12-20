@@ -31,7 +31,9 @@ I work on software for music production, browser-based creative tools, and small
 
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
-[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-56-3b82f6?style=flat-square)](https://drumvault-aaron.vercel.app)
+<!-- DRUMVAULT_VISITS:START -->
+[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-64-3b82f6?style=flat-square)](https://drumvault-aaron.vercel.app)
+<!-- DRUMVAULT_VISITS:END -->
 
 <img src="https://skillicons.dev/icons?i=js,supabase,vercel" height="32" alt="JavaScript, Supabase, and Vercel" />
 
