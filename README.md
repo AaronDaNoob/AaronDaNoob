@@ -92,10 +92,10 @@ A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-tim
 </td>
 <td width="50%" valign="top">
 
-### [ClubLaptops](https://clublaptops.vercel.app)
+### ClubLaptops
 <img src="https://img.shields.io/badge/ARCHIVED-9aa4b2?style=flat-square&labelColor=59636e" /> <img src="https://img.shields.io/badge/STARTED-Nov_2021-6b7280?style=flat-square&labelColor=374151" />
 
-A fully responsive e-commerce web application designed for browsing, filtering, and comparing personal computing hardware.
+A private e-commerce web application for browsing, filtering, and comparing personal computing hardware.
 
 <img src="https://skillicons.dev/icons?i=ts,react,vercel" height="32" alt="TypeScript, React, and Vercel" />
 
