@@ -25,7 +25,7 @@ I work on software for music production, browser-based creative tools, and small
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
 <!-- DRUMVAULT_VISITS:START -->
-[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-68-2a2730?style=flat-square&labelColor=111014)](https://drumvault-aaron.vercel.app)
+[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-69-3b82f6?style=flat-square)](https://drumvault-aaron.vercel.app)
 <!-- DRUMVAULT_VISITS:END -->
 
 </td>
@@ -37,7 +37,7 @@ A high-performance marketplace and digital storefront for producer-made sound de
 A modular quiz management and study platform featuring custom question banks, shuffled review rendering, and real-time assessment scoring.
 
 <!-- QUIZHUB_VISITS:START -->
-[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-14642-2a2730?style=flat-square&labelColor=111014)](https://quizhubbeta.vercel.app)
+[![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-14642-5cb85c?style=flat-square)](https://quizhubbeta.vercel.app)
 <!-- QUIZHUB_VISITS:END -->
 
 </td>
@@ -51,7 +51,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
 <!-- RETROVFX_VISITS:START -->
-[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-328-2a2730?style=flat-square&labelColor=111014)](https://retrovfx.vercel.app)
+[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-330-22c55e?style=flat-square)](https://retrovfx.vercel.app)
 <!-- RETROVFX_VISITS:END -->
 
 </td>
