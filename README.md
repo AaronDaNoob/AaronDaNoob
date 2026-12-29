@@ -1,3 +1,5 @@
+<div align="center">
+
 <img src="assets/card.svg" width="100%" alt="Aaron Lewis" />
 
 ECE undergrad. I produce music, engineer audio and write software.
@@ -9,8 +11,13 @@ I work on software for music production, browser-based creative tools, and small
 <a href="https://drumvault-aaron.vercel.app/#/producer/prod_aaron"><img src="assets/link-drum.svg" height="40" alt="DrumVault" /></a>
 <a href="https://guns.lol/prod_aaron"><img src="assets/link-guns.svg" height="40" alt="guns.lol" /></a>
 
+</div>
 
 <img src="assets/h-works.svg" width="100%" alt="Things I made" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [DrumVault](https://drumvault-aaron.vercel.app)
 <img src="https://img.shields.io/badge/BUILDING-e8e6ec?style=flat-square" /> <img src="https://img.shields.io/badge/STARTED-Nov_2026-2a2730?style=flat-square&labelColor=111014" />
@@ -21,6 +28,9 @@ A high-performance marketplace and digital storefront for producer-made sound de
 [![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-68-2a2730?style=flat-square&labelColor=111014)](https://drumvault-aaron.vercel.app)
 <!-- DRUMVAULT_VISITS:END -->
 
+</td>
+<td width="50%" valign="top">
+
 ### [QuizHub Beta](https://quizhubbeta.vercel.app)
 <img src="https://img.shields.io/badge/STABLE-e8e6ec?style=flat-square" /> <img src="https://img.shields.io/badge/STARTED-Oct_2025-2a2730?style=flat-square&labelColor=111014" />
 
@@ -29,6 +39,11 @@ A modular quiz management and study platform featuring custom question banks, sh
 <!-- QUIZHUB_VISITS:START -->
 [![QuizHub visits](https://img.shields.io/badge/QuizHub_visits-14642-2a2730?style=flat-square&labelColor=111014)](https://quizhubbeta.vercel.app)
 <!-- QUIZHUB_VISITS:END -->
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [RetroVFX](https://retrovfx.vercel.app)
 <img src="https://img.shields.io/badge/ACTIVE-e8e6ec?style=flat-square" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-2a2730?style=flat-square&labelColor=111014" />
@@ -39,21 +54,35 @@ An interactive browser graphics playground built for experimenting with nostalgi
 [![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-328-2a2730?style=flat-square&labelColor=111014)](https://retrovfx.vercel.app)
 <!-- RETROVFX_VISITS:END -->
 
+</td>
+<td width="50%" valign="top">
+
 ### [ClaudePool](https://github.com/AaronDaNoob/ClaudePool-beta)
 <img src="https://img.shields.io/badge/BUILDING-e8e6ec?style=flat-square" /> <img src="https://img.shields.io/badge/STARTED-Dec_2026-2a2730?style=flat-square&labelColor=111014" />
 
 An experimental AI-powered workspace application built to streamline collaborative coding, context organization, and developer workflows.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [MorphVST](https://github.com/AaronDaNoob/MorphVST-beta)
 <img src="https://img.shields.io/badge/BUILDING-e8e6ec?style=flat-square" /> <img src="https://img.shields.io/badge/STARTED-Oct_2026-2a2730?style=flat-square&labelColor=111014" />
 
 A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-time spectral morphing and advanced sound shaping.
 
+</td>
+<td width="50%" valign="top">
+
 ### ClubLaptops
 <img src="https://img.shields.io/badge/ARCHIVED-e8e6ec?style=flat-square" /> <img src="https://img.shields.io/badge/STARTED-Nov_2021-2a2730?style=flat-square&labelColor=111014" />
 
 A private e-commerce web application for browsing, filtering, and comparing personal computing hardware.
 
+</td>
+</tr>
+</table>
 
 <img src="assets/tools.svg" width="100%" alt="Technical stack" />
 
