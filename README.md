@@ -1,20 +1,21 @@
-# Aaron Lewis
-
-### Audio Engineer · Producer · Software Developer
-
-Electronics and Communication Engineering undergrad passionate about bridging hardware, software, and sound. Developing high-performance audio plugins, web applications, and immersive creative tools.
-
----
-
-## Technical Stack
-
 <div align="center">
 
-<img src="assets/tech-stack.svg" width="830" alt="Technical stack covering languages, web and backend, databases, creative tools, music production, HDL, EDA, CAD, and developer tools." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=200&section=header&text=Aaron%20Lewis&fontSize=56&fontColor=ffffff&fontAlignY=36" width="100%" alt="Aaron Lewis" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=600&lines=Audio+Engineer;Music+Producer;Software+Developer;Bridging+hardware%2C+software+and+sound" alt="Audio Engineer, Producer, Software Developer" />
+
+Electronics and Communication Engineering undergrad building audio plugins, web apps and creative tools.
 
 </div>
 
----
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/AaronLewis/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/prod_aaron/)
+[![DrumVault](https://img.shields.io/badge/DrumVault-FF5A1F?style=for-the-badge)](https://drumvault-aaron.vercel.app/#/producer/prod_aaron)
+[![Guns.lol](https://img.shields.io/badge/Guns.lol-18181B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0zIDEyaDE4TTEyIDNjMy4yIDMuMiAzLjIgMTQuOCAwIDE4TTEyIDNjLTMuMiAzLjItMy4yIDE0LjggMCAxOCIvPjwvc3ZnPg%3D%3D)](https://guns.lol/prod_aaron)
+
+</div>
 
 ## Current Focus
 
@@ -65,7 +66,7 @@ An interactive browser graphics playground built for experimenting with nostalgi
 [![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-328-22c55e?style=flat-square)](https://retrovfx.vercel.app)
 <!-- RETROVFX_VISITS:END -->
 
-<img src="https://cdn.simpleicons.org/react/61dafb" width="28" height="28" alt="React" /> <img src="https://cdn.simpleicons.org/typescript/3178c6" width="28" height="28" alt="TypeScript" /> <img src="https://cdn.simpleicons.org/webgl/990000" width="28" height="28" alt="WebGL" /> <img src="https://cdn.simpleicons.org/supabase/3ecf8e" width="28" height="28" alt="Supabase" /> <img src="https://cdn.simpleicons.org/vercel/ffffff" width="28" height="28" alt="Vercel" />
+<img src="https://cdn.simpleicons.org/react/61dafb" width="28" height="28" alt="React" /> <img src="https://cdn.simpleicons.org/typescript/3178c6" width="28" height="28" alt="TypeScript" /> <img src="https://cdn.simpleicons.org/webgl/990000" width="28" height="28" alt="WebGL" /> <img src="https://cdn.simpleicons.org/supabase/3ecf8e" width="28" height="28" alt="Supabase" /> <img src="https://cdn.simpleicons.org/vercel/888888" width="28" height="28" alt="Vercel" />
 
 </td>
 <td width="50%" valign="top">
@@ -87,7 +88,7 @@ An experimental AI-powered workspace application built to streamline collaborati
 
 A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-time spectral morphing and advanced sound shaping.
 
-<img src="https://skillicons.dev/icons?i=cpp" height="32" alt="C plus plus" /> <img src="https://cdn.simpleicons.org/juce/ffffff" width="32" height="32" alt="JUCE" />
+<img src="https://skillicons.dev/icons?i=cpp" height="32" alt="C plus plus" /> <img src="https://cdn.simpleicons.org/juce/8DC63F" width="32" height="32" alt="JUCE" />
 
 </td>
 <td width="50%" valign="top">
@@ -103,7 +104,13 @@ A private e-commerce web application for browsing, filtering, and comparing pers
 </tr>
 </table>
 
----
+## Technical Stack
+
+<div align="center">
+
+<img src="assets/tech-stack.svg" width="830" alt="Technical stack covering languages, web and backend, databases, creative tools, music production, HDL, EDA, CAD, and developer tools." />
+
+</div>
 
 ## Problem Solving
 
@@ -117,15 +124,4 @@ A private e-commerce web application for browsing, filtering, and comparing pers
 Profile activity refreshed: 2026-12-29 UTC
 <!-- DAILY_PROFILE_UPDATE:END -->
 
----
-
-## Connect
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/AaronLewis/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/prod_aaron/)
-[![DrumVault](https://img.shields.io/badge/DrumVault-FF5A1F?style=for-the-badge)](https://drumvault-aaron.vercel.app/#/producer/prod_aaron)
-[![Guns.lol](https://img.shields.io/badge/Guns.lol-18181B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0zIDEyaDE4TTEyIDNjMy4yIDMuMiAzLjIgMTQuOCAwIDE4TTEyIDNjLTMuMiAzLjItMy4yIDE0LjggMCAxOCIvPjwvc3ZnPg%3D%3D)](https://guns.lol/prod_aaron)
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=110&section=footer" width="100%" alt="" />
