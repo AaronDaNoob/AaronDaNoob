@@ -6,10 +6,10 @@ ECE undergrad. I produce music, engineer audio and write software.
 
 I work on software for music production, browser-based creative tools, and small products that make technical workflows easier to use.
 
-<a href="https://leetcode.com/u/AaronLewis/"><img src="assets/link-leetcode.svg" height="40" alt="LeetCode" /></a>
-<a href="https://www.instagram.com/prod_aaron/"><img src="assets/link-instagram.svg" height="40" alt="Instagram" /></a>
-<a href="https://drumvault-aaron.vercel.app/#/producer/prod_aaron"><img src="assets/link-drum.svg" height="40" alt="DrumVault" /></a>
-<a href="https://guns.lol/prod_aaron"><img src="assets/link-guns.svg" height="40" alt="guns.lol" /></a>
+<a href="https://leetcode.com/u/AaronLewis/"><img src="assets/link-leetcode.svg" height="48" alt="LeetCode" title="LeetCode" /></a>
+<a href="https://www.instagram.com/prod_aaron/"><img src="assets/link-instagram.svg" height="48" alt="Instagram" title="Instagram" /></a>
+<a href="https://drumvault-aaron.vercel.app/#/producer/prod_aaron"><img src="assets/link-drum.svg" height="48" alt="DrumVault" title="DrumVault" /></a>
+<a href="https://guns.lol/prod_aaron"><img src="assets/link-guns.svg" height="48" alt="guns.lol" title="guns.lol" /></a>
 
 </div>
 
