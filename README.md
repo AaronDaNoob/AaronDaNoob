@@ -1,4 +1,4 @@
-<img src="assets/name.svg" width="100%" alt="Aaron Lewis" />
+<img src="assets/hero.svg" width="100%" alt="Aaron Lewis" />
 
 ECE undergrad. I produce music, engineer audio and write software.
 
@@ -6,9 +6,8 @@ I work on software for music production, browser-based creative tools, and small
 
 [LeetCode](https://leetcode.com/u/AaronLewis/) · [Instagram](https://www.instagram.com/prod_aaron/) · [DrumVault](https://drumvault-aaron.vercel.app/#/producer/prod_aaron) · [guns.lol](https://guns.lol/prod_aaron)
 
----
 
-## Things I've made
+<img src="assets/h-works.svg" width="100%" alt="Things I've made" />
 
 ### [DrumVault](https://drumvault-aaron.vercel.app)
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
@@ -46,13 +45,12 @@ A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-tim
 A private e-commerce web application for browsing, filtering, and comparing personal computing hardware.
 <sub>archived</sub>
 
----
 
-## Tools
+<img src="assets/h-tools.svg" width="100%" alt="Tools" />
 
-<img src="assets/tech-stack.svg" width="100%" alt="Technical stack" />
+<img src="assets/tools.svg" width="100%" alt="Technical stack" />
 
-## LeetCode
+<img src="assets/h-leet.svg" width="100%" alt="LeetCode" />
 
 <a href="https://leetcode.com/u/AaronLewis/"><img src="https://leetcard.jacoblin.cool/AaronLewis?theme=dark" alt="LeetCode statistics" /></a>
 
