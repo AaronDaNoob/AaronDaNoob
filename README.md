@@ -4,7 +4,10 @@ ECE undergrad. I produce music, engineer audio and write software.
 
 I work on software for music production, browser-based creative tools, and small products that make technical workflows easier to use.
 
-[LeetCode](https://leetcode.com/u/AaronLewis/) · [Instagram](https://www.instagram.com/prod_aaron/) · [DrumVault](https://drumvault-aaron.vercel.app/#/producer/prod_aaron) · [guns.lol](https://guns.lol/prod_aaron)
+<a href="https://leetcode.com/u/AaronLewis/"><img src="assets/link-leetcode.svg" height="40" alt="LeetCode" /></a>
+<a href="https://www.instagram.com/prod_aaron/"><img src="assets/link-instagram.svg" height="40" alt="Instagram" /></a>
+<a href="https://drumvault-aaron.vercel.app/#/producer/prod_aaron"><img src="assets/link-drum.svg" height="40" alt="DrumVault" /></a>
+<a href="https://guns.lol/prod_aaron"><img src="assets/link-guns.svg" height="40" alt="guns.lol" /></a>
 
 
 <img src="assets/h-works.svg" width="100%" alt="Things I made" />
@@ -51,8 +54,6 @@ A cross-platform audio DSP plugin engineered in C++ and JUCE, built for real-tim
 
 A private e-commerce web application for browsing, filtering, and comparing personal computing hardware.
 
-
-<img src="assets/h-tools.svg" width="100%" alt="Tools" />
 
 <img src="assets/tools.svg" width="100%" alt="Technical stack" />
 
