@@ -51,7 +51,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
 <!-- RETROVFX_VISITS:START -->
-[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-330-22c55e?style=flat-square)](https://retrovfx.vercel.app)
+[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-332-22c55e?style=flat-square)](https://retrovfx.vercel.app)
 <!-- RETROVFX_VISITS:END -->
 
 </td>
