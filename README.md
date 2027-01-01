@@ -88,7 +88,9 @@ A private e-commerce web application for browsing, filtering, and comparing pers
 
 <img src="assets/h-leet.svg" width="100%" alt="LeetCode" />
 
-<a href="https://leetcode.com/u/AaronLewis/"><img src="https://leetcard.jacoblin.cool/AaronLewis?theme=dark&colors=111014,34313a,f4f3f6,bdb9c5,e8e6ec,a9a5b2,8f8b97,6f6b76&border=1&ext=heatmap" width="100%" alt="LeetCode statistics" /></a>
+<div align="center">
+<a href="https://leetcode.com/u/AaronLewis/"><img src="https://leetcard.jacoblin.cool/AaronLewis?theme=dark&colors=111014,34313a,f4f3f6,bdb9c5,e8e6ec,a9a5b2,8f8b97,6f6b76&border=1&ext=heatmap" width="72%" alt="LeetCode statistics" /></a>
+</div>
 
 <sub>
 
