@@ -2,9 +2,9 @@
 
 <img src="assets/card.svg" width="100%" alt="Aaron Lewis" />
 
-ECE undergrad. I produce music, engineer audio and write software.
+ECE undergrad. I produce music, engineer audio, and I'm honestly just a vibe coder.
 
-I work on software for music production, browser-based creative tools, and small products that make technical workflows easier to use.
+I build software for music production, browser-based creative tools, and small products that make technical workflows easier to use.
 
 <a href="https://leetcode.com/u/AaronLewis/"><img src="assets/link-leetcode.svg" height="48" alt="LeetCode" title="LeetCode" /></a>
 <a href="https://www.instagram.com/prod_aaron/"><img src="assets/link-instagram.svg" height="48" alt="Instagram" title="Instagram" /></a>
