@@ -25,7 +25,7 @@ I build software for music production, browser-based creative tools, and small p
 A high-performance marketplace and digital storefront for producer-made sound design tools, drumkits, and audio samples with real-time auth and cloud downloads.
 
 <!-- DRUMVAULT_VISITS:START -->
-[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-70-3b82f6?style=flat-square)](https://drumvault-aaron.vercel.app)
+[![DrumVault visits](https://img.shields.io/badge/DrumVault_visits-129-3b82f6?style=flat-square)](https://drumvault-aaron.vercel.app)
 <!-- DRUMVAULT_VISITS:END -->
 
 </td>
@@ -51,7 +51,7 @@ A modular quiz management and study platform featuring custom question banks, sh
 An interactive browser graphics playground built for experimenting with nostalgic visual effects, shaders, and retro aesthetic filters.
 
 <!-- RETROVFX_VISITS:START -->
-[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-332-22c55e?style=flat-square)](https://retrovfx.vercel.app)
+[![RetroVFX visits](https://img.shields.io/badge/RetroVFX_visits-338-22c55e?style=flat-square)](https://retrovfx.vercel.app)
 <!-- RETROVFX_VISITS:END -->
 
 </td>
